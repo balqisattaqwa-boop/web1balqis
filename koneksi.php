@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db   = "web1_pertemuan09"; // Sesuai dengan nama database di praktikum.sql
+$db = "web1balqisattaqwa"; // Sesuai dengan nama database di praktikum.sql
 
 $koneksi = mysqli_connect($host, $user, $pass, $db);
 
